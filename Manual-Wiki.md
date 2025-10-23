@@ -1,0 +1,1 @@
+Aqui encontraras toda la información para saber que hacer cuando un bot esté offline
