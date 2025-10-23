@@ -1,0 +1,1 @@
+1.verificar si está encendido fisicamente
